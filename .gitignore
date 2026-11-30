@@ -1,0 +1,100 @@
+# ==========================================
+# VM COMMAND CENTER
+# Proprietary Repository Protection
+# ==========================================
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+service-account*.json
+
+# Authentication and tokens
+.token
+.tokens
+*.secret
+*.credentials
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Logs and debugging
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+debug.log
+
+# Dependencies
+node_modules/
+vendor/
+bower_components/
+
+# Build and distribution files
+dist/
+build/
+out/
+coverage/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+
+# Python development
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+
+# Local databases and data
+*.sqlite
+*.sqlite3
+*.db
+local-data/
+private-data/
+backups/
+
+# Temporary and exported files
+*.temp
+*.orig
+*.rej
+*.old
+*.zip
+*.tar
+*.gz
+
+# Deployment and local configuration
+.vercel/
+.netlify/
+.firebase/
+terraform.tfstate
+terraform.tfstate.backup
+
+# Local environment overrides
+config.local.*
+settings.local.*
+local.settings.json
+
+# ==========================================
+# END VM COMMAND CENTER GITIGNORE
+# ==========================================
